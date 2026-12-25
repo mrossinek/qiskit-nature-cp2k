@@ -1,5 +1,10 @@
 # Qiskit Nature + CP2K Embedding
 
+> [!WARNING]
+> **Qiskit Nature + CP2K Embedding is no longer maintained**.
+> While you may continue to use it, or extend it by forking the repository, under the Apache 2.0 license, please note that it is provided as-is and without support.
+> It builds on [Qiskit Nature](https://github.com/qiskit-community/qiskit-nature), which is no longer maintained either, and on `qiskit.algorithms`, which was removed in Qiskit 1.0.
+
 This repository contains the utilities that are required for the communication
 between Qiskit Nature and CP2K.
 
